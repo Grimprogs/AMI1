@@ -1,0 +1,40 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Byte-compiled / optimized / DLL files
+*.pyc
+*.pyd
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Django stuff:
+*.sqlite3
+db.sqlite3
+media/
+
+# Local config
+ZA_AUDIT_CONFIG
+.env
+
+# Audio temp
+temp_audio/
+
+# IDEs
+.vscode/
+.idea/
+
+# Misc
+*.log
+*.pem
+*.key
+node_modules/

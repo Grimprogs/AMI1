@@ -1,0 +1,23 @@
+<h2>Audit {{ audit.id }}</h2>
+
+<h3>Audio</h3>
+<audio controls crossorigin="anonymous">
+  <source src="{{ audio_url }}"{% if resolved_content_type %} type="{{ resolved_content_type }}"{% endif %}>
+</audio>
+
+<h4>Debug</h4>
+<ul>
+  <li><strong>Stored URL:</strong> {{ raw_s3_url }}</li>
+  <li><strong>Resolved bucket:</strong> {{ resolved_bucket }}</li>
+  <li><strong>Resolved key:</strong> {{ resolved_key }}</li>
+  <li><strong>Presigned generated:</strong> {{ s3_resolved }}</li>
+  <li><strong>Presigned / audio URL (click to open):</strong> <a href="{{ audio_url }}" target="_blank">Open audio URL</a></li>
+</ul>
+
+<h3>Gemini Transcript</h3>
+
+{% if gemini %}
+  <p>{{ gemini.transcript }}</p>
+{% else %}
+  <p>No transcript found</p>
+{% endif %}

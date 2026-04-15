@@ -1,0 +1,11 @@
+<h2>Audits</h2>
+
+<ul>
+  {% for audit in audits %}
+    <li>
+      <a href="{% url 'audit_detail' audit.id %}">
+        Audit {{ audit.id }}
+      </a>
+    </li>
+  {% endfor %}
+</ul>
